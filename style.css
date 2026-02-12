@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'Melt-Swashes';
+    src: url('Assets/Fonts/Melt-Swashes.ttf') format('opentype');
+}
+
+body {
+    font-family: 'Melt-Swashes', cursive;
+    background-color: #c300ff;
+    color: white;
+}
+
+.pdp {
+    border-radius: 50%;
+    border: 5px solid #ff00d0;
+    transition: all 0.3s ease; /* rend l'animation fluide */
+}
+
+.pdp:hover {
+    transform: translateY(-8px);
+    border-color: #ff00d0;
+    box-shadow: 0 0 10px #ff00d0;
+}
+
+.title {
+    font-family: 'Melt-Swashes', cursive;
+    margin-bottom: auto;
+    color: #ffffff;
+}
+
+.title-diag {
+    font-family: 'Melt-Swashes', cursive;
+    margin-bottom: auto;
+    color: #ffffff;
+    transition: all 0.3s ease; /* rend l'animation fluide */
+}
+
+.title-diag:hover {
+    transform: translateY(-8px);
+    color: #ff00d0;
+    text-shadow: 0 0 10px #ff00d0;
+}
+
+.upPage {
+    max-width: 600px; /* limite la largeur */
+    margin: 20px auto; /* centre horizontalement */
+    background-color: #620a7c;
+    padding: 20px;
+    border-radius: 20px;
+    align-items: center; /* aligne verticalement */
+    gap: 15px; /* espace entre le P et le texte */
+    box-shadow: 10px 5px 3px rgb(107, 6, 105);
+    text-align: center;
+}
+
+main {
+    max-width: 600px; /* limite la largeur */
+    margin: 20px auto; /* centre horizontalement */
+    background-color: #620a7c;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 5px 3px rgb(107, 6, 105);
+    text-align: center;
+}
+
+.contact-info {
+    display: flex;
+}
+
+footer {
+    text-align: center;
+    font-size: 40px;
+}
